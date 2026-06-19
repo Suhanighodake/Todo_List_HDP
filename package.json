@@ -1,0 +1,25 @@
+{
+  "name": "hono-drizzle-postgres-todos",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "db:generate:migration": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "bun run ./scripts/seed.script.ts",
+    "db:reset": "bun run ./scripts/reset.script.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.12.26",
+    "mysql2": "^3.22.5",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/node": "^26.0.0",
+    "@types/pg": "^8.20.0",
+    "dotenv": "^17.4.2",
+    "drizzle-kit": "^0.31.10",
+    "drizzle-seed": "^0.3.1"
+  }
+}

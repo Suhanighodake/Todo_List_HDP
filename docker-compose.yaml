@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:17.5-alpine
+    restart: unless-stopped
+    ports:
+      - "5433:5432"
+    environment:
+      - POSTGRES_PASSWORD=suhani
+      - POSTGRES_USER=postgres
+      - POSTGRES_DB=todos
